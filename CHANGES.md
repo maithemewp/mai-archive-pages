@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.5 (12/6/26)
+* Changed: Updated the plugin updater to version 6.0.
+
 ## 1.4.4 (11/10/26)
 * Fixed: The archive content buttons no longer show on terms of private taxonomies, which have no archive page.
 * Changed: Requires PHP 8.1, the same as Mai Engine.
