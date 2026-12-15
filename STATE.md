@@ -15,8 +15,6 @@ Nothing.
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-archive-pages` prints only the plugin name.
-- `zsh ~/Plugins/.agents/stan-baseline.sh mai-archive-pages check` reports no errors.
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
 - Smoke: a local Herd site symlinks this plugin. Homepage and a category archive return 200 with no new Mai or PUC lines in its `debug.log`.
 
