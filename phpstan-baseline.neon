@@ -1,0 +1,139 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Constant OBJECT not found\.$#'
+			identifier: constant.notFound
+			count: 4
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Function genesis_markup not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Function mai_has_string not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Method Mai_Archive_Pages\:\:get_content_location\(\) should return string but empty return statement found\.$#'
+			identifier: return.empty
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Method Mai_Archive_Pages\:\:get_create_new_archive_page_url\(\) with return type void returns string but should not return anything\.$#'
+			identifier: return.void
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Method Mai_Archive_Pages\:\:get_edit_archive_button\(\) should return string but empty return statement found\.$#'
+			identifier: return.empty
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Method Mai_Archive_Pages\:\:has_string\(\) should return string but returns bool\.$#'
+			identifier: return.type
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Method Mai_Archive_Pages\:\:has_string\(\) should return string but returns false\.$#'
+			identifier: return.type
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Method Mai_Archive_Pages\:\:has_string\(\) should return string but returns true\.$#'
+			identifier: return.type
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Negated boolean expression is always false\.$#'
+			identifier: booleanNot.alwaysFalse
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Negated boolean expression is always true\.$#'
+			identifier: booleanNot.alwaysTrue
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^PHPDoc tag @var above a method has no effect\.$#'
+			identifier: varTag.misplaced
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Parameter \#2 \$context of function get_edit_post_link expects string, false given\.$#'
+			identifier: argument.type
+			count: 4
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Parameter \#2 \$post of function get_post_field expects int\|WP_Post\|null, string\|false\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Result of && is always false\.$#'
+			identifier: booleanAnd.alwaysFalse
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Result of method Mai_Archive_Pages\:\:get_create_new_archive_page_url\(\) \(void\) is used\.$#'
+			identifier: method.void
+			count: 2
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Strict comparison using \=\=\= between ''private'' and ''publish'' will always evaluate to false\.$#'
+			identifier: identical.alwaysFalse
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Unreachable statement \- code above always terminates\.$#'
+			identifier: deadCode.unreachable
+			count: 1
+			path: classes/class-mai-archive-pages.php
+
+		-
+			message: '#^Constant OBJECT not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Function maiap_get_archive_page\(\) should return string\|WP_Post but empty return statement found\.$#'
+			identifier: return.empty
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Ternary operator condition is always true\.$#'
+			identifier: ternary.alwaysTrue
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Constant MAI_ARCHIVE_PAGES_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 2
+			path: mai-archive-pages.php
+
+		-
+			message: '#^Static property Mai_Archive_Pages_Plugin\:\:\$instance \(Mai_Archive_Pages_Plugin\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-archive-pages.php
